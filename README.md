@@ -1,4 +1,4 @@
-# Distributed Systems Practicals
+# Distributed Systems Practicals SPPU LP-V
 
 This repository contains Distributed Systems practical programs implemented and tested on Ubuntu Linux.
 
